@@ -1,0 +1,16 @@
+<resources>
+    <!-- Teks bersama (dipakai beberapa bagian) dan teks validasi -->
+    <string name="app_name">UangSakuKu</string>
+    <string name="pengaturan">Pengaturan</string>
+    <string name="kembali">Kembali</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+    <string name="rupiah_awalan">Rp </string>
+    <string name="tambah_belanja">Tambah belanja</string>
+    <string name="uang_saku">Uang saku</string>
+    <string name="error_nama_kosong">Nama barang tidak boleh kosong</string>
+    <string name="error_harga_kosong">Harga tidak boleh kosong</string>
+    <string name="error_harga_tidak_valid">Harga harus lebih dari 0</string>
+    <string name="error_uang_saku">Masukkan jumlah uang saku lebih dari 0</string>
+</resources>
