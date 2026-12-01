@@ -1,17 +1,27 @@
-// ==== BAGIAN: Agil ====
-// File ini masih KERANGKA SEMENTARA supaya proyek bisa dijalankan.
-// Ganti SELURUH isinya dengan kode AppDatabase.kt dari paket kode Agil.
-// Nanti berisi RoomDatabase.
-
+```kotlin
 package com.kelompok5.uangsakuku.data
 
 import android.content.Context
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
 
-class AppDatabase private constructor() {
+@Database(entities = [Belanja::class], version = 1, exportSchema = false)
+abstract class AppDatabase : RoomDatabase() {
 
-    fun belanjaDao(): BelanjaDao = BelanjaDao()
+    abstract fun belanjaDao(): BelanjaDao
 
     companion object {
-        fun getInstance(@Suppress("UNUSED_PARAMETER") context: Context): AppDatabase = AppDatabase()
+        @Volatile
+        private var instance: AppDatabase? = null
+
+        fun getInstance(context: Context): AppDatabase =
+            instance ?: synchronized(this) {
+                Room.databaseBuilder(
+                    context.applicationContext,
+                    AppDatabase::class.java,
+                    "uangsakuku.db"
+                ).build().also { instance = it }
+            }
     }
 }
