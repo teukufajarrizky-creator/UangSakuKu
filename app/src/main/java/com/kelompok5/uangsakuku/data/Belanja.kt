@@ -1,12 +1,13 @@
-// ==== BAGIAN: Agil ====
-// File ini masih KERANGKA SEMENTARA supaya proyek bisa dijalankan.
-// Ganti SELURUH isinya dengan kode Belanja.kt dari paket kode Agil.
-// Nanti berisi @Entity Room.
-
+```kotlin
 package com.kelompok5.uangsakuku.data
 
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+/** Satu catatan belanja: nama barang, harga, catatan, dan waktu pencatatan. */
+@Entity(tableName = "belanja")
 data class Belanja(
-    val id: Int = 0,
+    @PrimaryKey(autoGenerate = true) val id: Int = 0,
     val nama: String,
     val harga: Long,
     val catatan: String = "",
