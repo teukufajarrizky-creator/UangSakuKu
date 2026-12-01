@@ -1,0 +1,18 @@
+<resources>
+    <!-- Teks layar Pengaturan (bagian Rani) -->
+    <string name="uang_saku_judul">Uang saku</string>
+    <string name="uang_saku_petunjuk">Jumlah uang saku yang tersedia untuk dibelanjakan.</string>
+    <string name="uang_saku_tersimpan">Uang saku disimpan</string>
+    <string name="tema_judul">Tampilan</string>
+    <string name="tema_sistem">Ikuti sistem</string>
+    <string name="tema_terang">Terang</string>
+    <string name="tema_gelap">Gelap</string>
+    <string name="data_judul">Data</string>
+    <string name="hapus_semua">Hapus semua catatan</string>
+    <string name="hapus_semua_judul">Hapus semua catatan?</string>
+    <string name="hapus_semua_pesan">Seluruh catatan belanja akan dihapus permanen dan tidak bisa dikembalikan.</string>
+    <string name="semua_dihapus">Semua catatan dihapus</string>
+    <string name="tentang_judul">Tentang aplikasi</string>
+    <string name="tentang_isi">UangSakuKu versi %1$s. Aplikasi pencatat belanja dan sisa uang saku.</string>
+    <string name="tentang_anggota">Kelompok 5 – Pemrograman Berbasis Mobile, Universitas Teuku Umar: Teuku Fajar Rizki, Agil Adinda Riza, Tara Rosita, Syarifah Alya Ramatillah, Rani Dhairi Ummayyah Maha.</string>
+</resources>
