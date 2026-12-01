@@ -1,0 +1,17 @@
+<resources>
+    <string name="ubah">Ubah</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="ubah_belanja">Ubah belanja</string>
+    <string name="nama_barang">Nama barang</string>
+    <string name="harga">Harga</string>
+    <string name="catatan">Catatan (opsional)</string>
+    <string name="detail_belanja">Detail belanja</string>
+    <string name="tanggal">Tanggal</string>
+    <string name="catatan_label">Catatan</string>
+    <string name="catatan_kosong">Tidak ada catatan</string>
+    <string name="tidak_ditemukan_judul">Catatan tidak ditemukan</string>
+    <string name="tidak_ditemukan_pesan">Catatan ini mungkin sudah dihapus.</string>
+    <string name="hapus_judul">Hapus catatan?</string>
+    <string name="hapus_pesan">Catatan \"%1$s\" akan dihapus dan total pengeluaran dihitung ulang.</string>
+    <string name="teks_bagikan">Aku belanja %1$s seharga %2$s (dicatat di UangSakuKu)</string>
+</resources>
