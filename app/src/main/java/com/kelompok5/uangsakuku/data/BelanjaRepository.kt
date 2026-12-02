@@ -1,24 +1,19 @@
-// ==== BAGIAN: Agil ====
-// File ini masih KERANGKA SEMENTARA supaya proyek bisa dijalankan.
-// Ganti SELURUH isinya dengan kode BelanjaRepository.kt dari paket kode Agil.
-
+```kotlin
 package com.kelompok5.uangsakuku.data
 
 import kotlinx.coroutines.flow.Flow
-import kotlinx.coroutines.flow.flowOf
 
-@Suppress("UNUSED_PARAMETER")
-class BelanjaRepository(dao: BelanjaDao) {
+class BelanjaRepository(private val dao: BelanjaDao) {
 
-    val semuaBelanja: Flow<List<Belanja>> = flowOf(emptyList())
+    val semuaBelanja: Flow<List<Belanja>> = dao.getSemua()
 
-    fun getBelanja(id: Int): Flow<Belanja?> = flowOf(null)
+    fun getBelanja(id: Int): Flow<Belanja?> = dao.getById(id)
 
-    suspend fun tambah(belanja: Belanja) {}
+    suspend fun tambah(belanja: Belanja) = dao.tambah(belanja)
 
-    suspend fun ubah(belanja: Belanja) {}
+    suspend fun ubah(belanja: Belanja) = dao.ubah(belanja)
 
-    suspend fun hapus(id: Int) {}
+    suspend fun hapus(id: Int) = dao.hapusById(id)
 
-    suspend fun hapusSemua() {}
+    suspend fun hapusSemua() = dao.hapusSemua()
 }
