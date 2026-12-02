@@ -1,0 +1,18 @@
+<resources>
+    <!-- Teks layar Beranda (bagian Tara) -->
+    <string name="coba_lagi">Coba lagi</string>
+    <string name="sisa_uang_saku">Sisa uang saku</string>
+    <string name="total_keluar">Total keluar</string>
+    <string name="persen_terpakai">%1$d%% uang saku terpakai</string>
+    <string name="uang_saku_belum_diatur">Uang saku belum diatur.</string>
+    <string name="atur_sekarang">Atur sekarang</string>
+    <string name="melebihi_uang_saku">Pengeluaran sudah melebihi uang saku!</string>
+    <string name="cari_barang">Cari nama barang</string>
+    <string name="hapus_pencarian">Hapus pencarian</string>
+    <string name="kosong_judul">Belum ada catatan belanja</string>
+    <string name="kosong_pesan">Tekan tombol + untuk mencatat barang yang kamu beli.</string>
+    <string name="cari_kosong_judul">Barang tidak ditemukan</string>
+    <string name="cari_kosong_pesan">Coba kata kunci lain.</string>
+    <string name="gagal_judul">Terjadi kesalahan</string>
+    <string name="gagal_pesan">Catatan belanja gagal dimuat. Silakan coba lagi.</string>
+</resources>
